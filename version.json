@@ -1,8 +1,8 @@
 {
-  "version": "v96",
-  "build": 96,
+  "version": "v98.6",
+  "build": 97,
   "apk": "https://github.com/15767954089/dreamracer/releases/latest/download/DreamRacer.apk",
   "md5": "",
   "size": 0,
-  "notes": "修复模式页点击穿透、更新源多镜像、自由模式城市分步容错"
+  "notes": "车库滚轮/触屏滑动选车；911 白红、GT-R 黄白新配色；EMP 脉冲炮 + 热诱弹/电磁屏障；胜利界面显示各选手车辆；海洋图每局结束自动复位；修复能量球的粉色光片。"
 }
