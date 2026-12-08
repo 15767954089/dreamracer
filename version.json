@@ -1,8 +1,8 @@
 {
   "version": "v96",
   "build": 96,
-  "apk": "https://github.com/15767954089/dreamracer/releases/download/v96/DreamRacer.apk",
+  "apk": "https://github.com/15767954089/dreamracer/releases/latest/download/DreamRacer.apk",
   "md5": "",
-  "size": 96033645,
+  "size": 0,
   "notes": "修复模式页点击穿透、更新源多镜像、自由模式城市分步容错"
 }
