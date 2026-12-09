@@ -1,8 +1,6 @@
 {
-  "version": "v99.9",
-  "build": 110,
+  "version": "v101.8",
+  "build": 129,
   "apk": "https://github.com/15767954089/dreamracer/releases/latest/download/DreamRacer.apk",
-  "md5": "",
-  "size": 0,
-  "notes": "七台车统一限速 300km/h（氮气不再突破上限）；AI 提速：按 v=√(vc²+2ad) 算速度剖面，直道跑满、进弯前刚好刹车，目标速度系数提高到 0.86~1.0。"
+  "notes": "修复热诱弹/爆炸残留成为品红球：特效挂回运行时层级，退赛与重载前先清扫野物体"
 }
