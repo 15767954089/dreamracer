@@ -1,8 +1,8 @@
 {
-  "version": "v99.2",
-  "build": 103,
+  "version": "v99.4",
+  "build": 105,
   "apk": "https://github.com/15767954089/dreamracer/releases/latest/download/DreamRacer.apk",
   "md5": "",
   "size": 0,
-  "notes": "星环终点跳台后移 20m（距终点 33m），坡长 52m、坡顶抬高 5.6m，坡度更陡；起跳角 15°，空气墙加高到 15m。"
+  "notes": "进游戏的安装权限提示改成游戏内说明卡：讲清楚这个权限只用于游戏内更新、安装包只来自官方源、不读取相册通讯录文件；点「去开启权限」直达系统设置页，也可「以后再说」。"
 }
