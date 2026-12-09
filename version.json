@@ -1,8 +1,8 @@
 {
-  "version": "v99.4",
-  "build": 105,
+  "version": "v99.6",
+  "build": 107,
   "apk": "https://github.com/15767954089/dreamracer/releases/latest/download/DreamRacer.apk",
   "md5": "",
   "size": 0,
-  "notes": "进游戏的安装权限提示改成游戏内说明卡：讲清楚这个权限只用于游戏内更新、安装包只来自官方源、不读取相册通讯录文件；点「去开启权限」直达系统设置页，也可「以后再说」。"
+  "notes": "修复安装权限说明卡按钮点不动的问题（全屏挡板抢走了 hotControl，改成只在卡片四周挡点击）；同时保留上一版「不再假报已是最新」和清单缓存穿透。"
 }
