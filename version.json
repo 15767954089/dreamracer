@@ -1,8 +1,8 @@
 {
-  "version": "v99.6",
-  "build": 107,
+  "version": "v99.8",
+  "build": 109,
   "apk": "https://github.com/15767954089/dreamracer/releases/latest/download/DreamRacer.apk",
   "md5": "",
   "size": 0,
-  "notes": "修复安装权限说明卡按钮点不动的问题（全屏挡板抢走了 hotControl，改成只在卡片四周挡点击）；同时保留上一版「不再假报已是最新」和清单缓存穿透。"
+  "notes": "AI 重做：前瞻收敛、按曲率算弯道极限速度、转向双反馈+平滑、预测位置防撞墙、入弯走外线；整体略强且少撞墙。含 v99.7 的出包自动版本号、权限说明卡、更新检查修复。"
 }
