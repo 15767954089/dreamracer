@@ -1,8 +1,8 @@
 {
-  "version": "v99.8",
-  "build": 109,
+  "version": "v99.9",
+  "build": 110,
   "apk": "https://github.com/15767954089/dreamracer/releases/latest/download/DreamRacer.apk",
   "md5": "",
   "size": 0,
-  "notes": "AI 重做：前瞻收敛、按曲率算弯道极限速度、转向双反馈+平滑、预测位置防撞墙、入弯走外线；整体略强且少撞墙。含 v99.7 的出包自动版本号、权限说明卡、更新检查修复。"
+  "notes": "七台车统一限速 300km/h（氮气不再突破上限）；AI 提速：按 v=√(vc²+2ad) 算速度剖面，直道跑满、进弯前刚好刹车，目标速度系数提高到 0.86~1.0。"
 }
